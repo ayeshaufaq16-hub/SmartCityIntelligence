@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+serving/
+models/
+spark_processing/jars/*.jar
+.env
+.DS_Store
+*.log

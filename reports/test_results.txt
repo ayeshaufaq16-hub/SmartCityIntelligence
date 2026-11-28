@@ -1,0 +1,82 @@
+SmartCity IQ test run - Sun Nov 29 04:51:47 PKT 2026
+
+=== 1. Datasets, Kafka producer, end-to-end integration (pytest) ===
+tests/test_datasets.py::test_schema_and_row_count[traffic] PASSED        [  3%]
+tests/test_datasets.py::test_schema_and_row_count[pollution] PASSED      [  6%]
+tests/test_datasets.py::test_schema_and_row_count[weather] PASSED        [  9%]
+tests/test_datasets.py::test_schema_and_row_count[energy] PASSED         [ 12%]
+tests/test_datasets.py::test_unique_keys_and_hourly_continuity[traffic] PASSED [ 15%]
+tests/test_datasets.py::test_unique_keys_and_hourly_continuity[pollution] PASSED [ 18%]
+tests/test_datasets.py::test_unique_keys_and_hourly_continuity[weather] PASSED [ 21%]
+tests/test_datasets.py::test_unique_keys_and_hourly_continuity[energy] PASSED [ 25%]
+tests/test_datasets.py::test_total_records PASSED                        [ 28%]
+tests/test_datasets.py::test_missing_values_are_rare PASSED              [ 31%]
+tests/test_datasets.py::test_value_ranges PASSED                         [ 34%]
+tests/test_datasets.py::test_cross_domain_relationships_exist PASSED     [ 37%]
+tests/test_datasets.py::test_seasonality_smog_season PASSED              [ 40%]
+tests/test_datasets.py::test_ground_truth_and_metadata PASSED            [ 43%]
+tests/test_end_to_end.py::test_1_csv_source PASSED                       [ 46%]
+tests/test_end_to_end.py::test_2_kafka_holds_all_records PASSED          [ 50%]
+tests/test_end_to_end.py::test_3_spark_consumed_kafka PASSED             [ 53%]
+tests/test_end_to_end.py::test_4_hdfs_layers_exist[/smartcity/raw/traffic] PASSED [ 56%]
+tests/test_end_to_end.py::test_4_hdfs_layers_exist[/smartcity/processed/pollution] PASSED [ 59%]
+tests/test_end_to_end.py::test_4_hdfs_layers_exist[/smartcity/integrated/smart_city] PASSED [ 62%]
+tests/test_end_to_end.py::test_4_hdfs_layers_exist[/smartcity/analytics/daily] PASSED [ 65%]
+tests/test_end_to_end.py::test_4_hdfs_layers_exist[/smartcity/ml/models/energy_demand] PASSED [ 68%]
+tests/test_end_to_end.py::test_4b_hdfs_parquet_partitioned_by_month PASSED [ 71%]
+tests/test_end_to_end.py::test_5_hive_queries_hdfs_data PASSED           [ 75%]
+tests/test_end_to_end.py::test_6_mllib_models_trained_and_evaluated PASSED [ 78%]
+tests/test_end_to_end.py::test_7_fastapi_serves_real_results PASSED      [ 81%]
+tests/test_end_to_end.py::test_8_react_dashboard_served_and_proxies_api PASSED [ 84%]
+tests/test_producer.py::test_convert_types_and_nulls PASSED              [ 87%]
+tests/test_producer.py::test_topic_mapping PASSED                        [ 90%]
+tests/test_producer.py::test_read_dataset_yields_json_serialisable_records PASSED [ 93%]
+tests/test_producer.py::test_malformed_samples_are_not_valid_records PASSED [ 96%]
+tests/test_producer.py::test_live_produce_and_consume_roundtrip PASSED   [100%]
+============================== 32 passed in 8.32s ==============================
+
+=== 2. Backend API (pytest) ===
+tests/test_api.py::test_health PASSED                                    [  3%]
+tests/test_api.py::test_meta_counts PASSED                               [  7%]
+tests/test_api.py::test_overview_filters_by_area_and_date PASSED         [ 10%]
+tests/test_api.py::test_domains[traffic] PASSED                          [ 14%]
+tests/test_api.py::test_domains[pollution] PASSED                        [ 17%]
+tests/test_api.py::test_domains[weather] PASSED                          [ 21%]
+tests/test_api.py::test_domains[energy] PASSED                           [ 25%]
+tests/test_api.py::test_invalid_area_rejected PASSED                     [ 28%]
+tests/test_api.py::test_empty_period_returns_404 PASSED                  [ 32%]
+tests/test_api.py::test_risk_weights_normalised PASSED                   [ 35%]
+tests/test_api.py::test_ml_models_have_real_metrics_and_baselines PASSED [ 39%]
+tests/test_api.py::test_predictions_endpoint PASSED                      [ 42%]
+tests/test_api.py::test_anomaly_evaluation_present PASSED                [ 46%]
+tests/test_api.py::test_alert_resolve_roundtrip PASSED                   [ 50%]
+tests/test_api.py::test_csv_and_pdf_reports PASSED                       [ 53%]
+tests/test_api.py::test_assistant_intents[Which area has the highest traffic congestion?-ranking-congestion] PASSED [ 57%]
+tests/test_api.py::test_assistant_intents[Which area has the worst air quality?-ranking-Gulberg] PASSED [ 60%]
+tests/test_api.py::test_assistant_intents[How does temperature affect energy consumption?-correlation-r =] PASSED [ 64%]
+tests/test_api.py::test_assistant_intents[What is the predicted traffic volume in Gulberg?-prediction-Gulberg] PASSED [ 67%]
+tests/test_api.py::test_assistant_intents[Which area has the highest risk score?-ranking-City Condition] PASSED [ 71%]
+tests/test_api.py::test_assistant_intents[Show pollution trends for the last seven days-trend-AQI] PASSED [ 75%]
+tests/test_api.py::test_assistant_intents[Compare DHA and Gulberg energy use-compare-DHA] PASSED [ 78%]
+tests/test_api.py::test_assistant_intents[How accurate is the energy model?-model_quality-MAE] PASSED [ 82%]
+tests/test_api.py::test_assistant_intents[What is the peak traffic hour in Johar Town?-peak-:00] PASSED [ 85%]
+tests/test_api.py::test_assistant_does_not_guess PASSED                  [ 89%]
+tests/test_api.py::test_hive_guard_blocks_writes PASSED                  [ 92%]
+tests/test_api.py::test_live_pipeline_status PASSED                      [ 96%]
+tests/test_api.py::test_live_hive_query PASSED                           [100%]
+============================== 28 passed in 4.38s ==============================
+
+=== 3. Spark transformation logic (spark-submit inside the Spark container) ===
+[PASS] valid messages parsed
+[PASS] malformed messages quarantined
+[PASS] out-of-range vehicle_count set to null
+[PASS] invalid value counted
+[PASS] event_time typed as timestamp
+[PASS] de-duplication keeps one row
+[PASS] de-duplication keeps latest offset
+[PASS] missing hour interpolated to 20.0
+0 failure(s)
+
+=== 4. Frontend type-check + production build ===
+✓ built in 298ms
+frontend build OK

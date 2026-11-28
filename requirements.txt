@@ -1,0 +1,6 @@
+# Python environment on the host (data generation, Kafka producer, API, tests)
+pandas==2.2.3
+numpy==2.2.1
+pyarrow==18.1.0
+kafka-python-ng==2.2.3
+-r backend/requirements.txt

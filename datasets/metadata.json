@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "start": "2025-01-01 00:00:00",
+  "end": "2025-12-31 23:00:00",
+  "frequency": "hourly",
+  "areas": 5,
+  "records_per_dataset": 43800,
+  "total_records": 175200,
+  "injected_missing_values": {
+    "traffic": 33,
+    "pollution": 74,
+    "weather": 70,
+    "energy": 20
+  },
+  "injected_anomalies": 45,
+  "synthetic": true
+}

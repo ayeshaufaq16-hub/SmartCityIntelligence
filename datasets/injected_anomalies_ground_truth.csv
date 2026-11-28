@@ -1,0 +1,46 @@
+area_id,area_name,timestamp,metric,original_value,injected_value
+A01,Gulberg,2025-01-08 17:00:00,vehicle_count,1254.0,3079.0
+A01,Gulberg,2025-01-18 17:00:00,pm25,109.3,318.84
+A01,Gulberg,2025-01-29 02:00:00,energy_consumption,20.43,44.6
+A01,Gulberg,2025-02-05 12:00:00,vehicle_count,890.0,2445.0
+A01,Gulberg,2025-03-29 08:00:00,pm25,120.89,335.96
+A01,Gulberg,2025-06-22 14:00:00,energy_consumption,153.19,350.84
+A01,Gulberg,2025-09-01 05:00:00,vehicle_count,228.0,822.0
+A01,Gulberg,2025-09-06 16:00:00,pm25,54.41,207.5
+A01,Gulberg,2025-11-17 12:00:00,energy_consumption,30.4,55.08
+A02,Johar Town,2025-01-14 13:00:00,vehicle_count,727.0,1743.0
+A02,Johar Town,2025-03-21 16:00:00,pm25,76.66,285.21
+A02,Johar Town,2025-03-28 09:00:00,energy_consumption,22.44,49.09
+A02,Johar Town,2025-04-13 09:00:00,vehicle_count,565.0,1558.0
+A02,Johar Town,2025-04-17 17:00:00,pm25,73.35,231.3
+A02,Johar Town,2025-04-30 05:00:00,energy_consumption,14.27,28.48
+A02,Johar Town,2025-06-02 07:00:00,vehicle_count,688.0,1729.0
+A02,Johar Town,2025-06-28 15:00:00,pm25,34.39,160.69
+A02,Johar Town,2025-09-18 12:00:00,energy_consumption,77.2,179.39
+A03,DHA,2025-02-05 06:00:00,vehicle_count,396.0,1146.0
+A03,DHA,2025-02-15 06:00:00,pm25,127.92,417.37
+A03,DHA,2025-04-08 03:00:00,energy_consumption,16.1,31.87
+A03,DHA,2025-05-17 01:00:00,vehicle_count,94.0,459.0
+A03,DHA,2025-05-24 20:00:00,pm25,64.11,209.81
+A03,DHA,2025-06-29 09:00:00,energy_consumption,72.13,134.03
+A03,DHA,2025-09-16 17:00:00,vehicle_count,814.0,1900.0
+A03,DHA,2025-10-17 18:00:00,pm25,73.89,224.7
+A03,DHA,2025-10-21 10:00:00,energy_consumption,32.43,68.7
+A04,Model Town,2025-01-09 08:00:00,vehicle_count,673.0,1620.0
+A04,Model Town,2025-01-14 22:00:00,pm25,191.92,562.28
+A04,Model Town,2025-02-28 04:00:00,energy_consumption,12.81,29.72
+A04,Model Town,2025-03-16 23:00:00,vehicle_count,119.0,514.0
+A04,Model Town,2025-03-20 15:00:00,pm25,49.06,182.27
+A04,Model Town,2025-04-07 16:00:00,energy_consumption,68.99,163.95
+A04,Model Town,2025-04-21 01:00:00,vehicle_count,79.0,426.0
+A04,Model Town,2025-08-09 05:00:00,pm25,42.54,154.12
+A04,Model Town,2025-12-02 06:00:00,energy_consumption,15.89,35.97
+A05,Wapda Town,2025-03-11 16:00:00,vehicle_count,565.0,1408.0
+A05,Wapda Town,2025-04-09 04:00:00,pm25,60.97,195.57
+A05,Wapda Town,2025-04-11 12:00:00,energy_consumption,31.69,69.98
+A05,Wapda Town,2025-05-24 14:00:00,vehicle_count,445.0,1110.0
+A05,Wapda Town,2025-07-19 00:00:00,pm25,31.28,128.99
+A05,Wapda Town,2025-07-22 23:00:00,energy_consumption,17.38,37.77
+A05,Wapda Town,2025-07-30 18:00:00,vehicle_count,588.0,1483.0
+A05,Wapda Town,2025-10-10 09:00:00,pm25,129.71,357.19
+A05,Wapda Town,2025-11-26 00:00:00,energy_consumption,11.28,21.94

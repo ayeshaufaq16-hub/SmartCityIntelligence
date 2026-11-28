@@ -1,0 +1,37 @@
+[
+  {
+    "area_id": "A01",
+    "area_name": "Gulberg",
+    "latitude": 31.512,
+    "longitude": 74.344,
+    "coordinate_note": "approximate neighbourhood centroid, not a sensor location"
+  },
+  {
+    "area_id": "A02",
+    "area_name": "Johar Town",
+    "latitude": 31.4697,
+    "longitude": 74.2728,
+    "coordinate_note": "approximate neighbourhood centroid, not a sensor location"
+  },
+  {
+    "area_id": "A03",
+    "area_name": "DHA",
+    "latitude": 31.473,
+    "longitude": 74.406,
+    "coordinate_note": "approximate neighbourhood centroid, not a sensor location"
+  },
+  {
+    "area_id": "A04",
+    "area_name": "Model Town",
+    "latitude": 31.4838,
+    "longitude": 74.326,
+    "coordinate_note": "approximate neighbourhood centroid, not a sensor location"
+  },
+  {
+    "area_id": "A05",
+    "area_name": "Wapda Town",
+    "latitude": 31.4337,
+    "longitude": 74.2654,
+    "coordinate_note": "approximate neighbourhood centroid, not a sensor location"
+  }
+]
